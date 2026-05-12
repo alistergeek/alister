@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alister Food | Admin</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Admin Panel</h1>
+      <p>Manage menu, coupons, payment key, and orders</p>
+    </header>
+
+    <main class="layout">
+      <section class="panel">
+        <h2>Menu Management</h2>
+        <div class="field-row multi">
+          <input id="foodName" placeholder="Item name" />
+          <input id="foodPrice" type="number" placeholder="Price (₹)" />
+          <input id="foodImage" placeholder="Image URL" />
+          <button id="addFoodBtn" class="btn primary">Add Item</button>
+        </div>
+        <div id="adminMenuList"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Delivery Areas</h2>
+        <div class="field-row">
+          <input id="areaName" placeholder="Add deliverable area" />
+          <button id="addAreaBtn" class="btn">Add Area</button>
+        </div>
+        <div id="areaList"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Coupons & Payment Settings</h2>
+        <div class="field-row">
+          <input id="couponCode" placeholder="Coupon (e.g. SAVE50)" />
+          <input id="couponDiscount" type="number" placeholder="Discount %" />
+          <button id="addCouponBtn" class="btn">Add Coupon</button>
+        </div>
+        <div id="couponList"></div>
+
+        <div class="field-row">
+          <input id="paymentKeyInput" placeholder="Payment key" />
+          <button id="savePaymentKeyBtn" class="btn primary">Update Payment Key</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Order Tracking</h2>
+        <p>Statuses: Placed → Accepted → On the Go → Completed / Cancelled</p>
+        <div id="ordersList"></div>
+      </section>
+    </main>
+
+    <script src="store.js"></script>
+    <script src="admin.js"></script>
+  </body>
+</html>
