@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alister Food | Customer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Alister Food</h1>
+      <p>Indian local delivery • INR • IST</p>
+    </header>
+
+    <main class="layout">
+      <section class="panel">
+        <h2>Delivery Area Check</h2>
+        <p>We currently deliver only in selected areas.</p>
+        <div class="field-row">
+          <input id="areaInput" placeholder="Enter area (e.g., Andheri East)" />
+          <button id="checkAreaBtn" class="btn primary">Check</button>
+        </div>
+        <p id="areaResult" class="note"></p>
+      </section>
+
+      <section class="panel">
+        <h2>Menu</h2>
+        <div id="menuGrid" class="menu-grid"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Cart & Checkout</h2>
+        <div id="cartItems"></div>
+        <p class="total">Total: <strong id="cartTotal">₹0</strong></p>
+
+        <div class="field-row">
+          <input id="couponInput" placeholder="Coupon code" />
+          <button id="applyCouponBtn" class="btn">Apply</button>
+        </div>
+        <p id="couponResult" class="note"></p>
+
+        <label class="checkbox"><input type="checkbox" id="codMode" /> Cash on Delivery (COD)</label>
+        <button id="placeOrderBtn" class="btn primary full">Place Order</button>
+
+        <div class="payment-box">
+          <h3>Payment key shown to customer</h3>
+          <code id="paymentKey"></code>
+          <small>(Admin can update this key in Admin Panel.)</small>
+        </div>
+      </section>
+    </main>
+
+    <script src="store.js"></script>
+    <script src="customer.js"></script>
+  </body>
+</html>
